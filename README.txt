@@ -1,4 +1,11 @@
-﻿CADASTRE BACKUP EXTRACTS - FILE GUIDE
+THIS IS ONLY A RE-PUBLICATION/DIFFUSION OF PREVIOUSLY WIDELY DIFFUSED/LEAKED DATA 
+THE GITHUB ACCOUNT OWNER IS NOT RESPONSIBLE FOR THE LEAK .
+ 
+ 
+ 
+ 
+ 
+ CADASTRE BACKUP EXTRACTS - FILE GUIDE
 Output folder: D:\d
 
 Sources:
@@ -33,6 +40,6 @@ Binary and image findings:
   2023-05-10-binary-assets.jsonl contains the database-side image metadata index. Actual image files are exported to D:\d\images_2023-05-10, with one JPEG per row; image-export-index.csv maps each filename to its row and link fields and includes byte sizes and SHA-256 hashes.
   Likely image references by matching column names: Arrivee_Img.Num_A -> Arrivee.Num_A; Depart_Img.Num_D -> Depart.Num_d; Temp_Img.Agent -> an agent field. These are naming-based links; none of the three databases declares foreign-key constraints.
 
-Handling note: these files contain personal information and raw account/password candidates. Keep D:\d access restricted.
+Handling note: these files contain personal information and raw account/password candidates. Keep a very restricted usage if these data . 
 
 
