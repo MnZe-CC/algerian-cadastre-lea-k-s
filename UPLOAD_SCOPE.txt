@@ -1,0 +1,6 @@
+﻿Public upload scope
+
+This repository includes all non-image files from D:\d, including both 2022 curated TXT exports and the credential/account candidate file.
+It also includes 4,167 of the 7,902 2023 JPEG images: 4,000 Arrivee_Img, 163 Depart_Img and all 4 Temp_Img images. These are 52.7% of the image rows and about 1.08 GB.
+The image-export-index.csv maps all 7,902 local images; some indexed images are not present in this repository.
+The remaining image files stay in the local D:\d\images_2023-05-10 folder.

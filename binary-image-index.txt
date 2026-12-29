@@ -1,0 +1,14 @@
+﻿BINARY / IMAGE INDEX
+Snapshot 2022-07-18: no binary/image columns.
+Snapshot 2022-11-02: no binary/image columns.
+Snapshot 2023-05-10: 7902 image rows; total payload bytes 2165358789.
+JSONL index: D:\d\2023-05-10-binary-assets.jsonl
+The index lists table, row IDs/link fields, byte size and detected format; raw image bytes are not included here.
+Likely matching references: Arrivee_Img.Num_A -> Arrivee.Num_A; Depart_Img.Num_D -> Depart.Num_d; Temp_Img.Agent -> agent field. No foreign-key constraints are declared.
+dbo.Arrivee_Img.img: 7735 rows; 2121903678 bytes; JPEG=7735
+dbo.Depart_Img.img: 163 rows; 42286723 bytes; JPEG=163
+dbo.Temp_Img.img: 4 rows; 1168388 bytes; JPEG=4
+
+Actual files exported: D:\d\images_2023-05-10 (7,902 JPEG files, 2,165,358,789 bytes).
+Export mapping and SHA-256 hashes: D:\d\image-export-index.csv.
+

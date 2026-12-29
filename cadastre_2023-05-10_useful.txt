@@ -1,0 +1,13 @@
+# Curated data extract
+# Snapshot: 2023-05-10 | database: Cadastre_Img_2023
+# Fields are selected by name for people, locations, contact, account/credential, property, document and record references.
+# JSON Lines; dates are ISO 8601. This file can contain personal data and account/password values.
+
+=== TABLE [dbo].[Temp_Img] | selected_columns=3 ===
+# Field categories: id=record/reference; Agent=name/person/organization; Range=record/reference
+# Columns: ["id","Agent","Range"]
+{"id":746,"Agent":"BOUSSELOUB Amel                                             ","Range":1}
+{"id":747,"Agent":"BOUSSELOUB Amel                                             ","Range":2}
+{"id":748,"Agent":"BOUSSELOUB Amel                                             ","Range":3}
+{"id":749,"Agent":"BOUSSELOUB Amel                                             ","Range":4}
+
